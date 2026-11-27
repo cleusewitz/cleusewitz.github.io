@@ -1,7 +1,7 @@
 {
-  "version": "0.44.0",
-  "versionCode": 73,
-  "apkUrl": "https://cleusewitz.github.io/drivelink/DriveLink-0.44.0.apk",
-  "notes": "전송 중 오버레이를 칩 디자인으로(접힘 원↔캡슐, 드래그 스냅, 끊김 표시). 위젯: 카드 탭 시 앱 중복열림 수정 + 크기 컴팩트.",
+  "version": "0.45.0",
+  "versionCode": 74,
+  "apkUrl": "https://cleusewitz.github.io/drivelink/DriveLink-0.45.0.apk",
+  "notes": "애프터블로우 화면 그래픽을 새 이미지로 교체(작동 중 파란 ON / 대기 회색 OFF).",
   "htmlUrl": "https://cleusewitz.github.io/drivelink/"
 }
