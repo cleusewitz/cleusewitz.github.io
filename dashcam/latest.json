@@ -1,7 +1,7 @@
 {
-  "version": "0.9.6",
-  "versionCode": 18,
-  "apkUrl": "https://cleusewitz.github.io/dashcam/DashCam-0.9.6.apk",
-  "notes": "① 4분할 재생 시 네 각도가 시간이 갈수록 어긋나던 것 수정 — 전방을 기준으로 자동 재싱크해 함께 맞춰 재생돼요. ② 필름스트립의 빨간 '사고 시점' 마커가 트림 슬라이더 핸들과 좌표가 어긋나 보이던 것을 같은 위치로 정렬. ③ 카메라 각도를 바꾸면 잡아둔 자르기 구간이 이전 각도 값으로 남던 것을 리셋.",
+  "version": "0.9.7",
+  "versionCode": 19,
+  "apkUrl": "https://cleusewitz.github.io/dashcam/DashCam-0.9.7.apk",
+  "notes": "USB 영상이 일부만 보이거나 안 보이던 문제 수정 — 폴더 스캔을 훨씬 빠르게 바꾸고(꽉 찬 USB에서도), 폴더 하나에 문제가 있어도 나머지 영상은 다 보이게 했어요. RecentClips 하위 폴더, SavedClips/SentryClips 폴더를 직접 고른 경우도 인식.",
   "htmlUrl": "https://cleusewitz.github.io/dashcam/"
 }
