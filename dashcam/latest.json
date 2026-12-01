@@ -1,7 +1,7 @@
 {
-  "version": "0.9.7",
-  "versionCode": 19,
-  "apkUrl": "https://cleusewitz.github.io/dashcam/DashCam-0.9.7.apk",
-  "notes": "USB 영상이 일부만 보이거나 안 보이던 문제 수정 — 폴더 스캔을 훨씬 빠르게 바꾸고(꽉 찬 USB에서도), 폴더 하나에 문제가 있어도 나머지 영상은 다 보이게 했어요. RecentClips 하위 폴더, SavedClips/SentryClips 폴더를 직접 고른 경우도 인식.",
+  "version": "0.9.8",
+  "versionCode": 20,
+  "apkUrl": "https://cleusewitz.github.io/dashcam/DashCam-0.9.8.apk",
+  "notes": "설정 > '스캔 진단' 추가 — 앱이 USB에서 찾은 폴더·영상 수를 보여주고 복사할 수 있어요(영상 누락 원인 확인용).",
   "htmlUrl": "https://cleusewitz.github.io/dashcam/"
 }
