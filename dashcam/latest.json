@@ -1,7 +1,7 @@
 {
-  "version": "0.9.8",
-  "versionCode": 20,
-  "apkUrl": "https://cleusewitz.github.io/dashcam/DashCam-0.9.8.apk",
-  "notes": "설정 > '스캔 진단' 추가 — 앱이 USB에서 찾은 폴더·영상 수를 보여주고 복사할 수 있어요(영상 누락 원인 확인용).",
+  "version": "0.9.9",
+  "versionCode": 21,
+  "apkUrl": "https://cleusewitz.github.io/dashcam/DashCam-0.9.9.apk",
+  "notes": "새 테슬라 펌웨어 저장 위치(TeslaCam/EncryptedClips) 인식 — 최근·센트리·수동저장 영상이 모두 목록에 나와요.",
   "htmlUrl": "https://cleusewitz.github.io/dashcam/"
 }
