@@ -1,7 +1,7 @@
 {
-  "version": "0.9.9",
-  "versionCode": 21,
-  "apkUrl": "https://cleusewitz.github.io/dashcam/DashCam-0.9.9.apk",
-  "notes": "새 테슬라 펌웨어 저장 위치(TeslaCam/EncryptedClips) 인식 — 최근·센트리·수동저장 영상이 모두 목록에 나와요.",
+  "version": "0.10.0",
+  "versionCode": 22,
+  "apkUrl": "https://cleusewitz.github.io/dashcam/DashCam-0.10.0.apk",
+  "notes": "테슬라 암호화 영상(2026.20+) 재생 지원 — 🔒 영상을 누르면 테슬라 로그인 후 폰에서 바로 복호화해 재생해요(영상은 밖으로 안 나감). 설정에서 로그인/로그아웃.",
   "htmlUrl": "https://cleusewitz.github.io/dashcam/"
 }
