@@ -1,7 +1,1 @@
-{
-  "version": "0.10.0",
-  "versionCode": 22,
-  "apkUrl": "https://cleusewitz.github.io/dashcam/DashCam-0.10.0.apk",
-  "notes": "테슬라 암호화 영상(2026.20+) 재생 지원 — 🔒 영상을 누르면 테슬라 로그인 후 폰에서 바로 복호화해 재생해요(영상은 밖으로 안 나감). 설정에서 로그인/로그아웃.",
-  "htmlUrl": "https://cleusewitz.github.io/dashcam/"
-}
+{"version":"0.10.1","versionCode":23,"apkUrl":"https://cleusewitz.github.io/dashcam/DashCam-0.10.1.apk","notes":"암호화 영상 로딩 단축(첫 세그먼트만 받고 바로 재생·나머지 백그라운드), 받은 키 저장으로 재실행 후에도 즉시 재생","htmlUrl":"https://cleusewitz.github.io/dashcam/"}
