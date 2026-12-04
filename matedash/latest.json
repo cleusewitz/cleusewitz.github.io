@@ -1,1 +1,1 @@
-{"version":"1.65.11","versionCode":263,"apkUrl":"https://cleusewitz.github.io/matedash/MateDash-1.65.11.apk","notes":"이전 버전으로 되돌림","htmlUrl":"https://cleusewitz.github.io/matedash/"}
+{"version":"1.66.0","versionCode":264,"apkUrl":"https://cleusewitz.github.io/matedash/MateDash-1.66.0.apk","notes":"과속카메라 소스에 로드센트리 DB(오프라인) 추가·기본값, 도로 방향 필터로 옆길 카메라 오경보 감소, 신호단속 전용 카메라 구분, 클러스터 시뮬레이터에서도 카메라 안내 동작","htmlUrl":"https://cleusewitz.github.io/matedash/"}
