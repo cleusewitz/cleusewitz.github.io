@@ -1,1 +1,1 @@
-{"version":"1.66.3","versionCode":267,"apkUrl":"https://cleusewitz.github.io/matedash/MateDash-1.66.3.apk","notes":"주행 진단 로그 파일 저장(카메라·음성·위치, 최근 7일) — 설정 > 로그 > 파일 공유","htmlUrl":"https://cleusewitz.github.io/matedash/"}
+{"version": "1.66.4", "versionCode": 268, "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.4.apk", "notes": "신호 단속 카메라 음성에 거리 안내(전방 N미터), 카메라 로그에 좌/우·반대편 의심 표시", "htmlUrl": "https://cleusewitz.github.io/matedash/"}
