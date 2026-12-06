@@ -1,7 +1,7 @@
 {
-  "version": "1.66.11",
-  "versionCode": 275,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.11.apk",
-  "notes": "지도로 넘길 때 앱이 닫히던 문제 수정(뒤로 = 클러스터 복귀)",
+  "version": "1.66.12",
+  "versionCode": 276,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.12.apk",
+  "notes": "클러스터 지도를 네이티브 다크 지도로 교체(까만 화면 수정), 넘길 때 깜빡임 제거",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
