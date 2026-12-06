@@ -1,1 +1,1 @@
-{"version": "1.66.4", "versionCode": 268, "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.4.apk", "notes": "신호 단속 카메라 음성에 거리 안내(전방 N미터), 카메라 로그에 좌/우·반대편 의심 표시", "htmlUrl": "https://cleusewitz.github.io/matedash/"}
+{"version": "1.66.5", "versionCode": 269, "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.5.apk", "notes": "카메라 음성 지연 해소(느리면 기기 음성으로 바로 안내, 음성 캐시), 늦어진 카메라 안내 생략", "htmlUrl": "https://cleusewitz.github.io/matedash/"}
