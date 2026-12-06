@@ -1,1 +1,7 @@
-{"version": "1.66.5", "versionCode": 269, "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.5.apk", "notes": "카메라 음성 지연 해소(느리면 기기 음성으로 바로 안내, 음성 캐시), 늦어진 카메라 안내 생략", "htmlUrl": "https://cleusewitz.github.io/matedash/"}
+{
+  "version": "1.66.6",
+  "versionCode": 270,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.6.apk",
+  "notes": "늦게 도착한 Gemini 음성을 저장해 다음 주행부터 바로 재생, 설정>로그에서 저장된 음성 목록·듣기",
+  "htmlUrl": "https://cleusewitz.github.io/matedash/"
+}
