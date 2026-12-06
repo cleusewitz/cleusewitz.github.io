@@ -1,7 +1,7 @@
 {
-  "version": "1.66.10",
-  "versionCode": 274,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.10.apk",
-  "notes": "지도 페이지 진단 로그, 주행 로그 파일에 앱 버전 표시",
+  "version": "1.66.11",
+  "versionCode": 275,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.11.apk",
+  "notes": "지도로 넘길 때 앱이 닫히던 문제 수정(뒤로 = 클러스터 복귀)",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
