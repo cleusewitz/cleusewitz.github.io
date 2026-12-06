@@ -1,7 +1,7 @@
 {
-  "version": "1.66.7",
-  "versionCode": 271,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.7.apk",
-  "notes": "카메라 안내 음성(제한속도별·거리별, 신호)을 미리 만들어 저장 — 주행 중 바로 Gemini 음성",
+  "version": "1.66.8",
+  "versionCode": 272,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.8.apk",
+  "notes": "구간단속 데이터 보강(경찰청 966곳), 구간 진입/종료 음성 안내, 저장 음성 목소리 통일",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
