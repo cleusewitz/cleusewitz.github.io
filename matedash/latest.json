@@ -1,7 +1,7 @@
 {
-  "version": "1.66.9",
-  "versionCode": 273,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.9.apk",
-  "notes": "클러스터에서 옆으로 스와이프하면 네이버 지도 — 차 위치·목적지·주변 단속 카메라",
+  "version": "1.66.10",
+  "versionCode": 274,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.10.apk",
+  "notes": "지도 페이지 진단 로그, 주행 로그 파일에 앱 버전 표시",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
