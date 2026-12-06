@@ -1,1 +1,1 @@
-{"version": "1.66.1", "versionCode": 265, "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.1.apk", "notes": "기본 클러스터 디자인에도 단속 카메라·구간단속 배너 표시, 카메라 소스 변경 즉시 적용, 시뮬레이션 중 카메라 진단 상태줄", "htmlUrl": "https://cleusewitz.github.io/matedash/"}
+{"version":"1.66.2","versionCode":266,"apkUrl":"https://cleusewitz.github.io/matedash/MateDash-1.66.2.apk","notes":"카메라 안내 진단 로그: 설정 > 로그에 카메라 조회·제외 사유·안내·음성 재생 기록","htmlUrl":"https://cleusewitz.github.io/matedash/"}
