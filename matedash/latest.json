@@ -1,7 +1,7 @@
 {
-  "version": "1.66.8",
-  "versionCode": 272,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.8.apk",
-  "notes": "구간단속 데이터 보강(경찰청 966곳), 구간 진입/종료 음성 안내, 저장 음성 목소리 통일",
+  "version": "1.66.9",
+  "versionCode": 273,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.9.apk",
+  "notes": "클러스터에서 옆으로 스와이프하면 네이버 지도 — 차 위치·목적지·주변 단속 카메라",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
