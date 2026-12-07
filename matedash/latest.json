@@ -1,7 +1,7 @@
 {
-  "version": "1.66.24",
-  "versionCode": 288,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.24.apk",
-  "notes": "지도에 음성 안내 위치 표시, 시크바 이전/다음 안내·±30초 버튼, 너무 가깝거나 방향 모를 때 안내 생략",
+  "version": "1.66.25",
+  "versionCode": 289,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.25.apk",
+  "notes": "시뮬레이션 지도 오른쪽 안내 목록(접기/펴기, 누르면 이동), 녹화 재생 때 차가 멈춰 있던 문제 수정",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
