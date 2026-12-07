@@ -1,7 +1,7 @@
 {
-  "version": "1.66.18",
-  "versionCode": 282,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.18.apk",
-  "notes": "주행 상세 시뮬레이션: 나뉜 녹화를 이어서 하나로 재생",
+  "version": "1.66.19",
+  "versionCode": 283,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.19.apk",
+  "notes": "옆길 카메라 기준 60m · 시크바 얇게 + 카메라 지점 표시 · 핀치줌 화면 가운데 기준",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
