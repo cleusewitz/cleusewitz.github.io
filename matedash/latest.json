@@ -1,7 +1,7 @@
 {
-  "version": "1.66.17",
-  "versionCode": 281,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.17.apk",
-  "notes": "시뮬레이션 재생 위치 슬라이더 · 주행 상세에서 바로 시뮬레이션 · 지도 한 손가락 이동 · 주행 상세 날짜 정렬",
+  "version": "1.66.18",
+  "versionCode": 282,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.18.apk",
+  "notes": "주행 상세 시뮬레이션: 나뉜 녹화를 이어서 하나로 재생",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
