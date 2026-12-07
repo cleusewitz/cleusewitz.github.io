@@ -1,7 +1,7 @@
 {
-  "version": "1.66.15",
-  "versionCode": 279,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.15.apk",
-  "notes": "지도: 차 위치 갱신 사이를 부드럽게 이어 그려 끊김 없이 이동",
+  "version": "1.66.16",
+  "versionCode": 280,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.16.apk",
+  "notes": "차 위치가 멈추면 폰 GPS로 카메라 안내·지도 유지, 옆 도로 카메라 안내 제외, 신호 카메라 거리 반올림",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
