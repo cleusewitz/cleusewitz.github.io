@@ -1,7 +1,7 @@
 {
-  "version": "1.66.12",
-  "versionCode": 276,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.12.apk",
-  "notes": "클러스터 지도를 네이티브 다크 지도로 교체(까만 화면 수정), 넘길 때 깜빡임 제거",
+  "version": "1.66.13",
+  "versionCode": 277,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.13.apk",
+  "notes": "주행 자동 녹화 + 녹화 주행 시뮬레이션 재생, 지도 두 손가락 확대·축소",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
