@@ -1,7 +1,7 @@
 {
-  "version": "1.66.13",
-  "versionCode": 277,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.13.apk",
-  "notes": "주행 자동 녹화 + 녹화 주행 시뮬레이션 재생, 지도 두 손가락 확대·축소",
+  "version": "1.66.14",
+  "versionCode": 278,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.14.apk",
+  "notes": "지도: 차 위치가 없을 때 마지막 차 위치나 폰 GPS로 대신 표시",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
