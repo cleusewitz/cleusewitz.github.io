@@ -1,7 +1,7 @@
 {
-  "version": "1.66.14",
-  "versionCode": 278,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.14.apk",
-  "notes": "지도: 차 위치가 없을 때 마지막 차 위치나 폰 GPS로 대신 표시",
+  "version": "1.66.15",
+  "versionCode": 279,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.15.apk",
+  "notes": "지도: 차 위치 갱신 사이를 부드럽게 이어 그려 끊김 없이 이동",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
