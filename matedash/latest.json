@@ -1,7 +1,7 @@
 {
-  "version": "1.66.21",
-  "versionCode": 285,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.21.apk",
-  "notes": "시뮬레이션 건너뛰기 후 카메라 음성 안내가 빠지던 문제 수정",
+  "version": "1.66.22",
+  "versionCode": 286,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.22.apk",
+  "notes": "지도 차 움직임: 새 위치를 받을 때 멈추지 않고 이어지게",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
