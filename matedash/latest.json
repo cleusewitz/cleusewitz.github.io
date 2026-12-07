@@ -1,7 +1,7 @@
 {
-  "version": "1.66.19",
-  "versionCode": 283,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.19.apk",
-  "notes": "옆길 카메라 기준 60m · 시크바 얇게 + 카메라 지점 표시 · 핀치줌 화면 가운데 기준",
+  "version": "1.66.20",
+  "versionCode": 284,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.20.apk",
+  "notes": "지도 차 위치가 끊기지 않고 자연스럽게 이어지게",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
