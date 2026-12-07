@@ -1,7 +1,7 @@
 {
-  "version": "1.66.23",
-  "versionCode": 287,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.23.apk",
-  "notes": "신호 단속 카메라 음성에 제한속도 안내 추가",
+  "version": "1.66.24",
+  "versionCode": 288,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.24.apk",
+  "notes": "지도에 음성 안내 위치 표시, 시크바 이전/다음 안내·±30초 버튼, 너무 가깝거나 방향 모를 때 안내 생략",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
