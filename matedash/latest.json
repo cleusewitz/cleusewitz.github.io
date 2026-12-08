@@ -1,7 +1,7 @@
 {
-  "version": "1.66.27",
-  "versionCode": 291,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.27.apk",
-  "notes": "반대편 차로·옆 도로 카메라 안내 제외, 신호 카메라 배너를 '신호 단속'으로 표시",
+  "version": "1.66.28",
+  "versionCode": 292,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.28.apk",
+  "notes": "시뮬레이션 안내 목록에서 카메라별 '이 방향 안내 끄기', 설정에서 모두 다시 켜기",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
