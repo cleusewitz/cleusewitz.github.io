@@ -1,7 +1,7 @@
 {
-  "version": "1.66.26",
-  "versionCode": 290,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.26.apk",
-  "notes": "고속도로(제한 80 이상) 반대편 차로 카메라를 안내하지 않음",
+  "version": "1.66.27",
+  "versionCode": 291,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.27.apk",
+  "notes": "반대편 차로·옆 도로 카메라 안내 제외, 신호 카메라 배너를 '신호 단속'으로 표시",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
