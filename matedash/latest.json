@@ -1,7 +1,7 @@
 {
-  "version": "1.66.25",
-  "versionCode": 289,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.25.apk",
-  "notes": "시뮬레이션 지도 오른쪽 안내 목록(접기/펴기, 누르면 이동), 녹화 재생 때 차가 멈춰 있던 문제 수정",
+  "version": "1.66.26",
+  "versionCode": 290,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.26.apk",
+  "notes": "고속도로(제한 80 이상) 반대편 차로 카메라를 안내하지 않음",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
