@@ -1,7 +1,7 @@
 {
-  "version": "1.66.29",
-  "versionCode": 293,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.29.apk",
-  "notes": "목적지 카카오 경로선·경로 밖 카메라 제외, 안내 시점 보정(들릴 때 150m), 제한속도 카드에 카메라 정보",
+  "version": "1.66.30",
+  "versionCode": 294,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.30.apk",
+  "notes": "회전 중 옆길 카메라 안내 보류, 늦게 잡힌 카메라는 실제에 가까운 거리로 안내",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
