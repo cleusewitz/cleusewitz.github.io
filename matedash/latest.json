@@ -1,7 +1,7 @@
 {
-  "version": "1.66.31",
-  "versionCode": 295,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.31.apk",
-  "notes": "제한속도 카드에 마지막 제한속도 유지, 다음 단속 카메라와 거리 표시",
+  "version": "1.66.32",
+  "versionCode": 296,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.32.apk",
+  "notes": "주행 재생 안내 카드에 카메라까지 남은 거리 실시간 표시",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
