@@ -1,7 +1,7 @@
 {
-  "version": "1.66.33",
-  "versionCode": 297,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.33.apk",
-  "notes": "반대편 차로 카메라 판정 안정화, 램프 회전 중 안내 보류",
+  "version": "1.66.34",
+  "versionCode": 298,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.34.apk",
+  "notes": "고속도로 주행 중 옆 일반도로 신호 단속 카메라 안내 제외",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
