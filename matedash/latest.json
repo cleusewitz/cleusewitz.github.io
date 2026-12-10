@@ -1,7 +1,7 @@
 {
-  "version": "1.66.34",
-  "versionCode": 298,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.34.apk",
-  "notes": "고속도로 주행 중 옆 일반도로 신호 단속 카메라 안내 제외",
+  "version": "1.66.35",
+  "versionCode": 299,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.35.apk",
+  "notes": "카메라 안내를 도로 매칭으로 판단(옆·고가·램프 도로 카메라 오안내 제거)",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
