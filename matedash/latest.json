@@ -1,7 +1,7 @@
 {
-  "version": "1.66.32",
-  "versionCode": 296,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.32.apk",
-  "notes": "주행 재생 안내 카드에 카메라까지 남은 거리 실시간 표시",
+  "version": "1.66.33",
+  "versionCode": 297,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.33.apk",
+  "notes": "반대편 차로 카메라 판정 안정화, 램프 회전 중 안내 보류",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
