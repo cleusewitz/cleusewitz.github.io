@@ -1,7 +1,7 @@
 {
-  "version": "1.66.36",
-  "versionCode": 300,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.36.apk",
-  "notes": "카메라 안내 음성 고정(내장 여성 음성), 지도 카카오맵 적용(실패 시 기존 지도)",
+  "version": "1.66.37",
+  "versionCode": 301,
+  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.37.apk",
+  "notes": "테슬라메이트 주행으로 시뮬레이션 (녹화 없는 주행도 재생)",
   "htmlUrl": "https://cleusewitz.github.io/matedash/"
 }
