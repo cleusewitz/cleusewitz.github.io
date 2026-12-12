@@ -1,7 +1,1 @@
-{
-  "version": "1.66.37",
-  "versionCode": 301,
-  "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.37.apk",
-  "notes": "테슬라메이트 주행으로 시뮬레이션 (녹화 없는 주행도 재생)",
-  "htmlUrl": "https://cleusewitz.github.io/matedash/"
-}
+{"version":"1.66.38","versionCode":302,"apkUrl":"https://cleusewitz.github.io/matedash/MateDash-1.66.38.apk","notes":"테슬라메이트 재생 안내 목록 표시, 재생 중 가짜 목적지 제거","htmlUrl":"https://cleusewitz.github.io/matedash/"}
