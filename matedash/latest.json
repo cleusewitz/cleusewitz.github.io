@@ -1,1 +1,1 @@
-{"version":"1.66.42","versionCode":306,"apkUrl":"https://cleusewitz.github.io/matedash/MateDash-1.66.42.apk","notes":"TeslaMate 연결 화면 정리(연결 해제 버튼·Grafana는 호스트+포트·인증 칸 접기), VIN 로그아웃 설정 첫 화면으로, 지나온 길 항상 지도","htmlUrl":"https://cleusewitz.github.io/matedash/"}
+{"version":"1.66.43","versionCode":307,"apkUrl":"https://cleusewitz.github.io/matedash/MateDash-1.66.43.apk","notes":"TeslaMate 호스트 하나로 MQTT·Grafana 자동 연동(연결 후 ✅/인증 필요 표시), 연결된 채로 차량 ID 바꾸면 '변경 적용'으로 바로 재연결","htmlUrl":"https://cleusewitz.github.io/matedash/"}
