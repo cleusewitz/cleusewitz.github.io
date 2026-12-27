@@ -1,1 +1,1 @@
-{"version":"1.66.43","versionCode":307,"apkUrl":"https://cleusewitz.github.io/matedash/MateDash-1.66.43.apk","notes":"TeslaMate 호스트 하나로 MQTT·Grafana 자동 연동(연결 후 ✅/인증 필요 표시), 연결된 채로 차량 ID 바꾸면 '변경 적용'으로 바로 재연결","htmlUrl":"https://cleusewitz.github.io/matedash/"}
+{"version":"1.66.44","versionCode":308,"apkUrl":"https://cleusewitz.github.io/matedash/MateDash-1.66.44.apk","notes":"새 차 전비 0.0 수정(같은 모델 효율로 계산), 배터리 건강 기준을 차별로, Play 프로텍트 차단 시 안내","htmlUrl":"https://cleusewitz.github.io/matedash/"}
