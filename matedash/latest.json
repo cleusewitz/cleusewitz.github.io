@@ -1,1 +1,1 @@
-{"version":"1.66.44","versionCode":308,"apkUrl":"https://cleusewitz.github.io/matedash/MateDash-1.66.44.apk","notes":"새 차 전비 0.0 수정(같은 모델 효율로 계산), 배터리 건강 기준을 차별로, Play 프로텍트 차단 시 안내","htmlUrl":"https://cleusewitz.github.io/matedash/"}
+{"version":"1.66.45","versionCode":309,"apkUrl":"https://cleusewitz.github.io/matedash/MateDash-1.66.45.apk","notes":"첫 실행 화면 정리(가짜 숫자·unknown 제거, 블루투스 켜기·나중에 연결, 뒤로가기), 첫 화면 TeslaMate 연결, 지도앱 공유로 차 내비 목적지 전송(차가 자면 예약), 음성 안내 중 음악 줄이기, 음수·배터리 표기 수정","htmlUrl":"https://cleusewitz.github.io/matedash/"}
