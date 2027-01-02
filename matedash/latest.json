@@ -1,1 +1,1 @@
-{"version":"1.66.46","versionCode":310,"apkUrl":"https://cleusewitz.github.io/matedash/MateDash-1.66.46.apk","notes":"첫 실행 소개·연결 방법 비교표, 빈 카드마다 [연결하기], 폰 알림(충전 완료·중단, 문·창문 열림, 배터리 부족, 타이어), 위젯에 공조·잠금 버튼, 장소별 충전 단가 자동 적용, 키보드가 버튼 가리던 문제 수정","htmlUrl":"https://cleusewitz.github.io/matedash/"}
+{"version": "1.66.47", "versionCode": 311, "apkUrl": "https://cleusewitz.github.io/matedash/MateDash-1.66.47.apk", "notes": "가로 클러스터가 녹화 재생(시뮬레이션)만 나오던 문제 수정 · 시뮬레이션 중 끄기 버튼 · 화면 회전 시 앱 종료(크래시) 수정 · 공유 로그에 크래시·연결 기록 포함", "htmlUrl": "https://cleusewitz.github.io/matedash/"}
